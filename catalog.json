@@ -1,8 +1,20 @@
 {
   "categories": [
-    {"id": "sneakers", "title": "Кроссовки", "emoji": "👟"},
-    {"id": "clothing", "title": "Одежда", "emoji": "🧥"},
-    {"id": "accessories", "title": "Аксессуары", "emoji": "🧢"}
+    {
+      "id": "sneakers",
+      "title": "Кроссовки",
+      "emoji": "👟"
+    },
+    {
+      "id": "clothing",
+      "title": "Одежда",
+      "emoji": "🧥"
+    },
+    {
+      "id": "accessories",
+      "title": "Аксессуары",
+      "emoji": "🧢"
+    }
   ],
   "products": [
     {
@@ -10,40 +22,22 @@
       "category": "sneakers",
       "name": "Nike Air Max Deluxe",
       "description": "Dynamic Air — четыре камеры с воздухом, мягкий упругий шаг. Флагман сезона.",
-      "sizes": ["43"],
+      "sizes": [
+        "43"
+      ],
       "price": 200,
       "badge": "new drop",
       "is_new": true,
       "photo": "products/Nike_Air_Max_Deluxe.jpg"
     },
     {
-      "id": "shtani-ralph",
-      "category": "clothing",
-      "name": "Ralph Lauren",
-      "description": "Ralph Lauren Joggers. Спортивный комфорт в классическом стиле. Светло-серые штаны из мягкого флиса с фирменным логотипом. Идеальны для повседневной носки и расслабленного образа. Состояние 9/10, оригинал.",
-      "sizes": ["XL"],
-      "price": 120,
-      "badge": "new drop",
-      "is_new": true,
-      "photo": "products/shtani.jpg"
-    },
-    {
-      "id": "The-North-Face-Alaska-Puffer",
-      "category": "clothing",
-      "name": "The North Face Alaska Puffer ",
-      "description": "The North Face Alaska Puffer. Классика арктического стиля. Черная парка с теплым меховым капюшоном и фирменными деталями. Надежная защита от холода и ветра. Состояние 9.5/10, оригинал.",
-      "sizes": ["M"],
-      "price": 400,
-      "badge": "new drop",
-      "is_new": true,
-      "photo": "products/Alaska_Puffer.jpg"
-    },
-    {
       "id": "Karl-Kani",
       "category": "clothing",
       "name": "Karl-Kani",
       "description": "Оригинальная флисовая куртка Karl Kani в кремовом цвете. Размер M, состояние 9/10. Тёплая модель на молнии с воротником-стойкой и вышитым логотипом на груди. Идеальный вариант для холодной погоды.",
-      "sizes": ["M"],
+      "sizes": [
+        "M"
+      ],
       "price": 120,
       "badge": "new drop",
       "is_new": true,
@@ -54,7 +48,9 @@
       "category": "clothing",
       "name": "Tommy Hilfiger Vintage",
       "description": "Винтажная джинсовая куртка на молнии с вязаными рукавами. Деним с потёртостями, рукава тёмно-синие, у куртки воротник и карманы на молнии. Логотип на вороте и на нижнем краю.",
-      "sizes": ["M"],
+      "sizes": [
+        "M"
+      ],
       "price": 100,
       "badge": "new drop",
       "is_new": true,
@@ -65,7 +61,9 @@
       "category": "clothing",
       "name": "Nike Swoosh",
       "description": "Черный цвет, золотая надпись. Размер M, состояние 9/10. Классический крой с капюшоном и карманом-кенгуру.",
-      "sizes": ["L"],
+      "sizes": [
+        "L"
+      ],
       "price": 220,
       "badge": "new drop",
       "is_new": true,
@@ -76,44 +74,50 @@
       "category": "clothing",
       "name": "The North Face",
       "description": "Оригинальная куртка Ralph Lauren в классическом стиле. Цвет — бежевый/хаки. Размер L-XL. Состояние отличное — 9/10. Лёгкая ветровка с воротником-стойкой, застёжкой-молнией и фирменным логотипом Polo на груди. Идеальный вариант для межсезонья.",
-      "sizes": ["L"],
+      "sizes": [
+        "L"
+      ],
       "price": 220,
       "badge": "new drop",
       "is_new": true,
-     "photo": "products/The_North_Face.jpg"
+      "photo": "products/The_North_Face.jpg"
     },
     {
       "id": "Ralph-Lauren",
       "category": "clothing",
       "name": "Ralph Lauren",
       "description": "Оригинальная куртка Ralph Lauren в классическом стиле. Цвет — бежевый/хаки. Размер L-XL. Состояние отличное — 9/10. Лёгкая ветровка с воротником-стойкой, застёжкой-молнией и фирменным логотипом Polo на груди. Идеальный вариант для межсезонья.",
-      "sizes": ["L","XL"],
+      "sizes": [
+        "L",
+        "XL"
+      ],
       "price": 220,
       "badge": "new drop",
       "is_new": true,
       "photo": "products/polo.jpg"
     },
-    { 
-
+    {
       "id": "stone_island_1 hoodie",
       "category": "clothing",
       "name": "hoodie Stone Island",
       "description": " Отличный выбор для повседневной носки.",
-      "sizes": [ "M"],
-      "price": 440 ,
+      "sizes": [
+        "M"
+      ],
+      "price": 440,
       "badge": "new drop",
       "is_new": true,
       "photo": "products/stone_island_2.jpg"
     },
-
-    { 
-
+    {
       "id": "stone_island_1 jacket",
       "category": "clothing",
       "name": "Jacket Stone Island",
       "description": " Отличный выбор для повседневной носки.",
-      "sizes": [ "L"],
-      "price": 1000 ,
+      "sizes": [
+        "L"
+      ],
+      "price": 1000,
       "badge": "new drop",
       "is_new": true,
       "photo": "products/stone_island_1.jpg"
@@ -123,7 +127,12 @@
       "category": "clothing",
       "name": "Nike ACG Hoodie",
       "description": "Уютная толстовка с фирменным треугольным логотипом. Отличный выбор для повседневной носки.",
-      "sizes": ["S", "M", "L", "XL"],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "price": 120,
       "badge": "new drop",
       "is_new": true,
@@ -134,7 +143,9 @@
       "category": "sneakers",
       "name": "Lacoste",
       "description": "Твой повседневный Statement. Кроссовки Lacoste — это узнаваемый стиль, премиальное качество и комфорт на весь день. 100% оригинал.",
-      "sizes": [ "42"],
+      "sizes": [
+        "42"
+      ],
       "price": 120,
       "badge": "hit",
       "is_new": false,
@@ -145,8 +156,10 @@
       "category": "sneakers",
       "name": "Nike Air Force 1",
       "description": "Nike Air Force 1. Контрастный дизайн в черном цвете с яркими красными акцентами и неоновой подошвой. Классика, которая привлекает внимание. Состояние 9/10, оригинал.",
-      "sizes": [ "45.5"],
-      "price": 200 ,
+      "sizes": [
+        "45.5"
+      ],
+      "price": 200,
       "badge": "hit",
       "is_new": true,
       "photo": "products/Nike Air Force 1.jpg"
@@ -156,8 +169,11 @@
       "category": "sneakers",
       "name": "Nike ACG",
       "description": "Nike Gore-Tex. Водонепроницаемая мембрана, утилитарный бежевый дизайн и надежное сцепление. Защита от непогоды в стильном исполнении.",
-      "sizes": [ "41", "42"],
-      "price": 350 ,
+      "sizes": [
+        "41",
+        "42"
+      ],
+      "price": 350,
       "badge": "hit",
       "is_new": true,
       "photo": "products/Nike ACG.jpg"
@@ -167,7 +183,9 @@
       "category": "clothing",
       "name": "hoodie Carhartt",
       "description": "Carhartt Hoodie. Классика уличного стиля в минималистичном исполнении. Плотный черный материал, узнаваемый белый логотип и свободный крой. Идеальная база для повседневного гардероба — надежная, теплая и всегда в тренде.",
-      "sizes": ["M"],
+      "sizes": [
+        "M"
+      ],
       "price": 120,
       "badge": "new drop",
       "is_new": false,
@@ -178,7 +196,9 @@
       "category": "clothing",
       "name": "Air Jordan",
       "description": "Air Jordan Washed Hoodie. Эффект вываренного денима и винтажный стиль. Насыщенный горчично-коричневый оттенок, мягкий флис и легендарный логотип Jumpman. Идеальная вещь для тех, кто ценит уникальный уличный стиль. Состояние 10/10, оригинал.",
-      "sizes": ["L"],
+      "sizes": [
+        "L"
+      ],
       "price": 180,
       "badge": "new drop",
       "is_new": false,
@@ -189,7 +209,9 @@
       "category": "clothing",
       "name": "Air Jordan",
       "description": "Air Jordan Fleece Hoodie. Максимальный уют и узнаваемый стиль. Мягкий белый флис с легендарным номером «23» и фирменным логотипом. Идеально для прохладных вечеров и создания расслабленного уличного образа. 100% оригинал.",
-      "sizes": ["L"],
+      "sizes": [
+        "L"
+      ],
       "price": 180,
       "badge": "new drop",
       "is_new": false,
@@ -200,7 +222,9 @@
       "category": "clothing",
       "name": "Lonsdale Hoodie",
       "description": "Lonsdale London Hoodie. Атлетическая классика в темно-сером цвете. Плотный материал, узнаваемый белый логотип и удобный крой. Идеальная база для повседневного гардероба в стиле стритвир. Состояние 10/10, оригинал.",
-      "sizes": ["L"],
+      "sizes": [
+        "L"
+      ],
       "price": 120,
       "badge": "new drop",
       "is_new": true,
@@ -211,7 +235,9 @@
       "category": "clothing",
       "name": "Patagonia Fleece",
       "description": "Patagonia Fleece. Классика аутдор-стиля в темно-синем цвете. Мягкий, теплый флис с контрастными красными молниями и узнаваемым логотипом. Идеален для города и активного отдыха. Состояние 10/10, оригинал.",
-      "sizes": ["M"],
+      "sizes": [
+        "M"
+      ],
       "price": 100,
       "badge": "new drop",
       "is_new": true,
@@ -222,7 +248,10 @@
       "category": "clothing",
       "name": "Pants C.P. Company Chrome R",
       "description": "C.P. Company Chrome R. Технологичный минимализм в черном исполнении. Легкий, износостойкий материал и узнаваемый логотип на кармане. Идеальны для создания современного городского образа. Состояние: новые, оригинал.",
-      "sizes": ["L","XL"],
+      "sizes": [
+        "L",
+        "XL"
+      ],
       "price": 650,
       "badge": "new drop",
       "is_new": true,
@@ -233,7 +262,9 @@
       "category": "clothing",
       "name": "Jacket Trapstar Puffer ",
       "description": "Trapstar Puffer. Строгий черный дизайн с культовым белым логотипом. Теплый, объемный и невероятно стильный. Идеальный выбор для холодной погоды, который мгновенно делает образ заметным. Состояние 9.5/10, оригинал.",
-      "sizes": ["M"],
+      "sizes": [
+        "M"
+      ],
       "price": 350,
       "badge": "new drop",
       "is_new": true,
@@ -244,11 +275,68 @@
       "category": "accessories",
       "name": "New Era 59FIFTY NY",
       "description": "Классическая бейсболка с прямым козырьком.",
-      "sizes": ["7 1/8", "7 1/4", "7 3/8", "7 1/2"],
+      "sizes": [
+        "7 1/8",
+        "7 1/4",
+        "7 3/8",
+        "7 1/2"
+      ],
       "price": 49,
       "badge": null,
       "is_new": false,
       "photo": "products/ny-cap.jpg"
+    },
+    {
+      "id": "cp-company",
+      "category": "clothing",
+      "name": "CP Company",
+      "description": "Яркий зеленый стеганый пуховик с капюшоном.",
+      "sizes": [
+        "L"
+      ],
+      "price": 1700,
+      "badge": "new drop",
+      "is_new": true,
+      "photo": "products/cp-company-1796470069.jpg"
+    },
+    {
+      "id": "c-p-company-d-d-sh",
+      "category": "clothing",
+      "name": "C.P. Company «D.D. Shell»",
+      "description": "Яркий зеленый стеганый пуховик с капюшоном.",
+      "sizes": [
+        "L"
+      ],
+      "price": 1600,
+      "badge": "new drop",
+      "is_new": true,
+      "photo": "products/c-p-company-d-d-sh-1796472896.jpg"
+    },
+    {
+      "id": "c-p-company-d-d-2",
+      "category": "clothing",
+      "name": "C.P. Company «D.D. Shell»",
+      "description": "Яркий зеленый стеганый пуховик с капюшоном.",
+      "sizes": [
+        "L"
+      ],
+      "price": 1600,
+      "badge": "hit",
+      "is_new": false,
+      "photo": "products/c-p-company-d-d-2-1796473381.jpg"
+    },
+    {
+      "id": "c-p-company-d-d-3",
+      "category": "clothing",
+      "name": "C.P. Company «D.D. Shell»",
+      "description": "Яркий зеленый стеганый пуховик с капюшоном.",
+      "sizes": [
+        "L"
+      ],
+      "price": 1600,
+      "badge": "hit",
+      "is_new": false,
+      "photo": "products/c-p-company-d-d-3-1796474002.jpg"
     }
   ]
 }
