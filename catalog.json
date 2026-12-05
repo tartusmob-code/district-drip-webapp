@@ -287,45 +287,6 @@
       "photo": "products/ny-cap.jpg"
     },
     {
-      "id": "cp-company",
-      "category": "clothing",
-      "name": "CP Company",
-      "description": "Яркий зеленый стеганый пуховик с капюшоном.",
-      "sizes": [
-        "L"
-      ],
-      "price": 1700,
-      "badge": "new drop",
-      "is_new": false,
-      "photo": "products/cp-company-1796470069.jpg"
-    },
-    {
-      "id": "c-p-company-d-d-sh",
-      "category": "clothing",
-      "name": "C.P. Company «D.D. Shell»",
-      "description": "Яркий зеленый стеганый пуховик с капюшоном.",
-      "sizes": [
-        "L"
-      ],
-      "price": 1600,
-      "badge": "new drop",
-      "is_new": true,
-      "photo": "products/c-p-company-d-d-sh-1796472896.jpg"
-    },
-    {
-      "id": "c-p-company-d-d-2",
-      "category": "clothing",
-      "name": "C.P. Company «D.D. Shell»",
-      "description": "Яркий зеленый стеганый пуховик с капюшоном.",
-      "sizes": [
-        "L"
-      ],
-      "price": 1600,
-      "badge": "hit",
-      "is_new": false,
-      "photo": "products/c-p-company-d-d-2-1796473381.jpg"
-    },
-    {
       "id": "c-p-company-d-d-3",
       "category": "clothing",
       "name": "C.P. Company «D.D. Shell»",
