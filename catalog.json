@@ -350,6 +350,19 @@
       "badge": "new drop",
       "is_new": true,
       "photo": "products/stone-island-loom-1796550945.jpg"
+    },
+    {
+      "id": "stone-island-garme",
+      "category": "clothing",
+      "name": "Stone Island «Garment Dyed Micro Yarn Down»",
+      "description": "Состояние 9/10: вещь в отличном виде, без заметных потёртостей, повреждений ткани и дефектов фурнитуры; молнии работают исправно.",
+      "sizes": [
+        "M"
+      ],
+      "price": 850,
+      "badge": "new drop",
+      "is_new": true,
+      "photo": "products/stone-island-garme-1796551158.jpg"
     }
   ]
 }
