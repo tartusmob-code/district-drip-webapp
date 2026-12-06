@@ -471,6 +471,19 @@
       "badge": "new drop",
       "is_new": true,
       "photo": "products/nike-air-force-1-l-1796561441.jpg"
+    },
+    {
+      "id": "ralph-lauren-polo",
+      "category": "clothing",
+      "name": "Ralph Lauren Polo Bear",
+      "description": "Классический темно-синий свитшот Polo Ralph Lauren с принтом Polo Bear в пальто и шарфе.",
+      "sizes": [
+        "M"
+      ],
+      "price": 180,
+      "badge": "new drop",
+      "is_new": true,
+      "photo": "products/ralph-lauren-polo-1796561570.jpg"
     }
   ]
 }
