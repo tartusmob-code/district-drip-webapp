@@ -497,6 +497,19 @@
       "badge": "new drop",
       "is_new": true,
       "photo": "products/stone-island-1-4-z-1796561727.jpg"
+    },
+    {
+      "id": "stone-island-shado",
+      "category": "clothing",
+      "name": "Stone Island Shadow Project",
+      "description": "Черный воротниковый свитшот (пуловер) Stone Island с застежкой на пуговицы у горловины.",
+      "sizes": [
+        "M"
+      ],
+      "price": 525,
+      "badge": "new drop",
+      "is_new": true,
+      "photo": "products/stone-island-shado-1796561810.jpg"
     }
   ]
 }
