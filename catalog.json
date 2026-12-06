@@ -510,6 +510,19 @@
       "badge": "new drop",
       "is_new": true,
       "photo": "products/stone-island-shado-1796561810.jpg"
+    },
+    {
+      "id": "stone-island-cargo",
+      "category": "clothing",
+      "name": "Stone Island Cargo Pants",
+      "description": "Черные карго-джоггеры Stone Island с боковыми карманами, эластичным поясом и манжетами.",
+      "sizes": [
+        "M"
+      ],
+      "price": 450,
+      "badge": "new drop",
+      "is_new": true,
+      "photo": "products/stone-island-cargo-1796561956.jpg"
     }
   ]
 }
