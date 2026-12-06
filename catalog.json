@@ -377,6 +377,19 @@
       "badge": "new drop",
       "is_new": true,
       "photo": "products/moncler-tibb-down-1796551397.jpg"
+    },
+    {
+      "id": "ami-paris",
+      "category": "clothing",
+      "name": "Ami Paris",
+      "description": "",
+      "sizes": [
+        "L"
+      ],
+      "price": 550,
+      "badge": "new drop",
+      "is_new": true,
+      "photo": "products/ami-paris-1796551706.jpg"
     }
   ]
 }
