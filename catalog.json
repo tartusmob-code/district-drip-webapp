@@ -432,6 +432,19 @@
       "badge": "new drop",
       "is_new": true,
       "photo": "products/nike-lab-1796561123.jpg"
+    },
+    {
+      "id": "stone-island-nylon",
+      "category": "clothing",
+      "name": "Stone Island «Nylon Metal»",
+      "description": "Рубашка-куртка (овершот) Stone Island из легкой мятой ткани.",
+      "sizes": [
+        "M"
+      ],
+      "price": 800,
+      "badge": "new drop",
+      "is_new": true,
+      "photo": "products/stone-island-nylon-1796561238.jpg"
     }
   ]
 }
