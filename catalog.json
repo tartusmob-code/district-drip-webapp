@@ -537,6 +537,19 @@
       "badge": "new drop",
       "is_new": true,
       "photo": "products/stone-island-1796562074.jpg"
+    },
+    {
+      "id": "supreme-stone-isla",
+      "category": "clothing",
+      "name": "Supreme × Stone Island Cotton Cordura Shell Jacket “Mona Lis",
+      "description": "Легкая ветровка Stone Island с капюшоном и крупным принтом «Мона Лиза».",
+      "sizes": [
+        "L"
+      ],
+      "price": 2400,
+      "badge": "new drop",
+      "is_new": true,
+      "photo": "products/supreme-stone-isla-1796562195.jpg"
     }
   ]
 }
