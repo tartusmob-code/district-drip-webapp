@@ -484,6 +484,19 @@
       "badge": "new drop",
       "is_new": true,
       "photo": "products/ralph-lauren-polo-1796561570.jpg"
+    },
+    {
+      "id": "stone-island-1-4-z",
+      "category": "clothing",
+      "name": "Stone Island 1/4 Zip",
+      "description": "Базовый черный свитшот Stone Island на молнии (quarter-zip) с высоким воротом-стойкой.",
+      "sizes": [
+        "L"
+      ],
+      "price": 480,
+      "badge": "new drop",
+      "is_new": true,
+      "photo": "products/stone-island-1-4-z-1796561727.jpg"
     }
   ]
 }
