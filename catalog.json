@@ -403,6 +403,19 @@
       "badge": "new drop",
       "is_new": true,
       "photo": "products/c-p-company-1-4-zi-1796552202.jpg"
+    },
+    {
+      "id": "stone-island-micro",
+      "category": "clothing",
+      "name": "Stone Island «Micro Reps Down»",
+      "description": "Оливковая куртка-филд от Stone Island с утеплителем PrimaLoft, множеством карманов и фирменной нашивкой-компасом на рукаве.",
+      "sizes": [
+        "M"
+      ],
+      "price": 1000,
+      "badge": "new drop",
+      "is_new": true,
+      "photo": "products/stone-island-micro-1796554240.jpg"
     }
   ]
 }
