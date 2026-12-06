@@ -523,6 +523,20 @@
       "badge": "new drop",
       "is_new": true,
       "photo": "products/stone-island-cargo-1796561956.jpg"
+    },
+    {
+      "id": "stone-island",
+      "category": "clothing",
+      "name": "Stone Island",
+      "description": "Классический черный свитшот Stone Island (crewneck).",
+      "sizes": [
+        "XL",
+        "2XL"
+      ],
+      "price": 350,
+      "badge": "new drop",
+      "is_new": true,
+      "photo": "products/stone-island-1796562074.jpg"
     }
   ]
 }
