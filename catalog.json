@@ -363,6 +363,20 @@
       "badge": "new drop",
       "is_new": true,
       "photo": "products/stone-island-garme-1796551158.jpg"
+    },
+    {
+      "id": "moncler-tibb-down",
+      "category": "clothing",
+      "name": "Moncler Tibb Down West",
+      "description": "На фото — культовый мужской пуховик-жилет Moncler Tibb в черном цвете.",
+      "sizes": [
+        "L",
+        "XL"
+      ],
+      "price": 1200,
+      "badge": "new drop",
+      "is_new": true,
+      "photo": "products/moncler-tibb-down-1796551397.jpg"
     }
   ]
 }
