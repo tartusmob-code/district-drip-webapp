@@ -419,6 +419,19 @@
       "badge": "new drop",
       "is_new": true,
       "photo": "products/stone-island-micro-1796554240.jpg"
+    },
+    {
+      "id": "nike-lab",
+      "category": "clothing",
+      "name": "Nike LAB",
+      "description": "Светло-синий свитшот Nike с маленьким логотипом.",
+      "sizes": [
+        "L"
+      ],
+      "price": 160,
+      "badge": "new drop",
+      "is_new": true,
+      "photo": "products/nike-lab-1796561123.jpg"
     }
   ]
 }
