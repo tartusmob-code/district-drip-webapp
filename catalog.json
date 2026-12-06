@@ -287,6 +287,45 @@
       "photo": "products/ny-cap.jpg"
     },
     {
+      "id": "cp-company",
+      "category": "clothing",
+      "name": "CP Company",
+      "description": "Яркий зеленый стеганый пуховик с капюшоном.",
+      "sizes": [
+        "L"
+      ],
+      "price": 1700,
+      "badge": "new drop",
+      "is_new": false,
+      "photo": "products/cp-company-1796470069.jpg"
+    },
+    {
+      "id": "c-p-company-d-d-sh",
+      "category": "clothing",
+      "name": "C.P. Company «D.D. Shell»",
+      "description": "Яркий зеленый стеганый пуховик с капюшоном.",
+      "sizes": [
+        "L"
+      ],
+      "price": 1600,
+      "badge": "new drop",
+      "is_new": true,
+      "photo": "products/c-p-company-d-d-sh-1796472896.jpg"
+    },
+    {
+      "id": "c-p-company-d-d-2",
+      "category": "clothing",
+      "name": "C.P. Company «D.D. Shell»",
+      "description": "Яркий зеленый стеганый пуховик с капюшоном.",
+      "sizes": [
+        "L"
+      ],
+      "price": 1600,
+      "badge": "hit",
+      "is_new": false,
+      "photo": "products/c-p-company-d-d-2-1796473381.jpg"
+    },
+    {
       "id": "c-p-company-d-d-3",
       "category": "clothing",
       "name": "C.P. Company «D.D. Shell»",
@@ -298,6 +337,19 @@
       "badge": "hit",
       "is_new": false,
       "photo": "products/c-p-company-d-d-3-1796474002.jpg"
+    },
+    {
+      "id": "stone-island-loom",
+      "category": "clothing",
+      "name": "Stone Island «Loom Woven Chambers R-Nylon Down-TC»",
+      "description": "Легкий пуховик Stone Island Loom Woven Chambers : тонкий нейлон, пух 90/10, бесшовные перегородки, капюшон, молния, съемный патч на рукаве.",
+      "sizes": [
+        "XL"
+      ],
+      "price": 1200,
+      "badge": "new drop",
+      "is_new": true,
+      "photo": "products/stone-island-loom-1796550945.jpg"
     }
   ]
 }
