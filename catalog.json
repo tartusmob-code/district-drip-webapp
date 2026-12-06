@@ -325,7 +325,8 @@
       "price": 1600,
       "badge": "hit",
       "is_new": false,
-      "photo": "products/c-p-company-d-d-2-1796473381.jpg"
+      "photo": "products/c-p-company-d-d-2-1796473381.jpg",
+      "hidden": true
     },
     {
       "id": "c-p-company-d-d-3",
