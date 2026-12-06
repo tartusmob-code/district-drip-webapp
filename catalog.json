@@ -311,7 +311,8 @@
       "price": 1600,
       "badge": "new drop",
       "is_new": true,
-      "photo": "products/c-p-company-d-d-sh-1796472896.jpg"
+      "photo": "products/c-p-company-d-d-sh-1796472896.jpg",
+      "hidden": true
     },
     {
       "id": "c-p-company-d-d-2",
