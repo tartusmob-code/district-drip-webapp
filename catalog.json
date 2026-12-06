@@ -390,6 +390,19 @@
       "badge": "new drop",
       "is_new": true,
       "photo": "products/ami-paris-1796551706.jpg"
+    },
+    {
+      "id": "c-p-company-1-4-zi",
+      "category": "clothing",
+      "name": "C.P. Company 1/4 Zip",
+      "description": "свитшот C.P. Company Light Fleece Half Zip в бирюзовом/зеленом оттенке (окраска изделия — garment dyed):",
+      "sizes": [
+        "L"
+      ],
+      "price": 350,
+      "badge": "new drop",
+      "is_new": true,
+      "photo": "products/c-p-company-1-4-zi-1796552202.jpg"
     }
   ]
 }
