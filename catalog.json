@@ -458,6 +458,19 @@
       "badge": "new drop",
       "is_new": true,
       "photo": "products/stone-island-hoodi-1796561339.jpg"
+    },
+    {
+      "id": "nike-air-force-1-l",
+      "category": "sneakers",
+      "name": "Nike Air Force 1 Luxe",
+      "description": "Кроссовки Nike Air Force 1 в оттенке беж. Текстурированная кожа, контрастный коричневый воротник и подошва с эффектом винтажа.",
+      "sizes": [
+        "44"
+      ],
+      "price": 150,
+      "badge": "new drop",
+      "is_new": true,
+      "photo": "products/nike-air-force-1-l-1796561441.jpg"
     }
   ]
 }
