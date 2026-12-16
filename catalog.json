@@ -550,6 +550,20 @@
       "badge": "new drop",
       "is_new": true,
       "photo": "products/supreme-stone-isla-1796562195.jpg"
+    },
+    {
+      "id": "adidas-originals-x",
+      "category": "sneakers",
+      "name": "Adidas Originals X Jeremy Scott",
+      "description": "кроссовки из культовой коллаборации adidas Originals x Jeremy Scott — модель Forum Low Wings 1.0 «Money»",
+      "sizes": [
+        "41.5",
+        "42"
+      ],
+      "price": 350,
+      "badge": "new drop",
+      "is_new": true,
+      "photo": "products/adidas-originals-x-1797425448.jpg"
     }
   ]
 }
