@@ -591,6 +591,19 @@
       "badge": "new drop",
       "is_new": true,
       "photo": "products/lacoste-1798053645.jpg"
+    },
+    {
+      "id": "mammut-gore-tex",
+      "category": "clothing",
+      "name": "Mammut Gore-Tex",
+      "description": "Mammut Gore-Tex — чёрные мембранные штаны/брюки с боковыми молниями и красными акцентами на карманах. Размер L, состояние 10/10 (идеальное)",
+      "sizes": [
+        "L"
+      ],
+      "price": 180,
+      "badge": "new drop",
+      "is_new": true,
+      "photo": "products/mammut-gore-tex-1798053779.jpg"
     }
   ]
 }
