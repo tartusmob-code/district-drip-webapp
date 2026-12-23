@@ -564,6 +564,20 @@
       "badge": "new drop",
       "is_new": true,
       "photo": "products/adidas-originals-x-1797425448.jpg"
+    },
+    {
+      "id": "berghaus-aquafoil",
+      "category": "clothing",
+      "name": "Berghaus Aquafoil",
+      "description": "Продаётся куртка Berghaus Aquafoil в синем цвете — модель с капюшоном и центральной застёжкой. Размер M-L, состояние отличное (9.5/10)",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "price": 200,
+      "badge": "new drop",
+      "is_new": true,
+      "photo": "products/berghaus-aquafoil-1798053547.jpg"
     }
   ]
 }
