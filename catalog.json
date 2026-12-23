@@ -578,6 +578,19 @@
       "badge": "new drop",
       "is_new": true,
       "photo": "products/berghaus-aquafoil-1798053547.jpg"
+    },
+    {
+      "id": "lacoste",
+      "category": "clothing",
+      "name": "Lacoste",
+      "description": "Lacoste — утеплённая стёганая куртка (пуховик) бордового цвета с центральной молнией, воротником-стойкой и боковыми карманами на молнии. Размер M, состояние 9/10.",
+      "sizes": [
+        "M"
+      ],
+      "price": 180,
+      "badge": "new drop",
+      "is_new": true,
+      "photo": "products/lacoste-1798053645.jpg"
     }
   ]
 }
